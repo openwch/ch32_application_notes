@@ -1,6 +1,6 @@
 # Introduction
 
-[ÖÐÎÄ](README_zh.md) | English
+[ä¸­æ–‡](README_zh.md) | English
 
 This series of AN (Application Note) manuals focuses on the ***main function applications*** and ***implementation in typical*** scenarios of the CH32 series MCUs. It fills the detailed gaps in chip datasheets regarding "how to use functions and how to solve problems", while avoiding the overly macroscopic nature of reference manuals. Directly addressing the high-frequency technical needs that developers encounter in practical development, it provides reusable and verifiable solutions to shorten the project R&D cycle.
 
@@ -60,8 +60,13 @@ This series of AN (Application Note) manuals focuses on the ***main function app
 | Use and Comparison of USBPD and Different Chips | [AN37000](zh/AN37000/AN37000.md) |
 | Usage Tips for TIM Related to Motor Applications | [AN11002](zh/AN11002/AN11002.md) |
 | Debugging Method via Command Line | [AN91005](zh/AN91005/AN91005.md) |
-| EMI-related precautions | [AN94001] (zh/AN94001/AN94001.md)
-| Methods for diagnosing chip issues during debugging | [AN91006] (zh/AN91006/AN91006.md)
-| Introduction to the functions and usage of PIOC | [AN23000] (zh/AN23000/AN23000.md)
-| Transplantation of FatFS file system on MRS | [AN90003] (zh/AN90003/AN90003.md)
-| Transplantation of V467 with LVGL and screen-driving technique using PSRAM | [AN36002] (zh/AN36002/AN36002.md)
+| EMI-related precautions | [AN94001](zh/AN94001/AN94001.md)
+| Methods for diagnosing chip issues during debugging | [AN91006](zh/AN91006/AN91006.md)
+| Introduction to the functions and usage of PIOC | [AN23000](zh/AN23000/AN23000.md)
+| Transplantation of FatFS file system on MRS | [AN90003](zh/AN90003/AN90003.md)
+| Transplantation of V467 with LVGL and screen-driving technique using PSRAM | [AN36002](zh/AN36002/AN36002.md)
+| Using DVP | [AN19000](zh/AN19000/AN19000.md) |
+| Setting Up an Embedded AI Project with MRS2 | [AN91007](zh/AN91007/AN91007.md) |
+| PCB Layout Techniques | [AN94002](zh/AN94002/AN94002.md) |
+| ESD Protection Design | [AN94003](zh/AN94003/AN94003.md) |
+| Comparison of Timer Capture Features | [AN11003](zh/AN11003/AN11003.md) |
